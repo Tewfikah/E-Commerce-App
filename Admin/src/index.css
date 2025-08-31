@@ -1,0 +1,15 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Kaushan+Script&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Prata&display=swap');
+@import "tailwindcss";
+*{
+    font-family: Outfit;
+}
+select,input,textarea {
+    border: 1px solid #c2c2c2;
+    outline-color: #2399e7;
+    border-radius: 5px;
+}
+a.active{
+    background-color: #cbf3f3;
+    border-color: rgb(35, 153, 231);
+}
